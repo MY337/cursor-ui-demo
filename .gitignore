@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Test Reports
+allure-results/
+allure-report/
+*.html
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
